@@ -87,7 +87,7 @@ for d in "${DATASET_DIRS[@]}"; do
         MP7)
             args=(-e "$d/output.ppm" -i "$d/input.ppm" -t image)
             ;;
-            MP8)
+        MP8)
             args=(-e "$d/output.raw" -i "$d/data.raw,$d/col.raw,$d/row.raw,$d/vec.raw" -t vector)
             ;;
     esac
