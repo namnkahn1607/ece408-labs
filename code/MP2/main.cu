@@ -54,8 +54,8 @@ int main(int argc, char** argv) {
 
     wbTime_start(Compute, "Performing CUDA computation");
     //@@ Launch the GPU Kernel here
-    Mp2(deviceA, deviceB, deviceC, numARows, numAColumns, numBRows, numBColumns, numCRows,
-        numCColumns);
+    Sol2(deviceA, deviceB, deviceC, numARows, numAColumns, numBRows, numBColumns, numCRows,
+         numCColumns);
     cudaDeviceSynchronize();
     wbTime_stop(Compute, "Performing CUDA computation");
 

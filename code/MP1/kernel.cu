@@ -11,7 +11,7 @@ __global__ void VecAdd(float* in1, float* in2, float* out, int len) {
 
 } // namespace
 
-void Mp1(float* in1, float* in2, float* out, int len) {
+void Sol1(float* in1, float* in2, float* out, int len) {
     VecAdd<<<(len + 255) / 256, 256>>>(in1, in2, out, len);
     CUDA_CHECK_LAUNCH();
 }

@@ -30,8 +30,8 @@ unsigned int CountTile(int dimension) {
 
 } // namespace
 
-void Mp2(float* A, float* B, float* C, int numARows, int numAColumns, int numBRows, int numBColumns,
-         int numCRows, int numCColumns) {
+void Sol2(float* A, float* B, float* C, int numARows, int numAColumns, int numBRows,
+          int numBColumns, int numCRows, int numCColumns) {
     dim3 dim_grid{CountTile(numBColumns), CountTile(numARows), 1};
     dim3 dim_block{kTileWidth, kTileWidth, 1};
     MatrixMultiply<<<dim_grid, dim_block>>>(A, B, C, numARows, numAColumns, numBRows, numBColumns,
